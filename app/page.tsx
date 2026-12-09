@@ -2044,6 +2044,36 @@ const upcomingDebts = debts.filter(debt => {
   )}
 </section>
    
+<section className="panel" id="premium">
+  <p className="eyebrow">PLANEJAR+ PREMIUM</p>
+
+  {isPremium ? (
+    <>
+      <h2>Você já tem o Premium! 💚</h2>
+      <p>Aproveite todos os recursos para organizar sua vida financeira.</p>
+    </>
+  ) : (
+    <>
+      <h2>Vá além com o Premium</h2>
+      <p>Tenha mais controle, organização e liberdade financeira.</p>
+
+      <h2>R$ 9,90 <small>/ mês</small></h2>
+      <p>Ou R$ 79,90 por ano.</p>
+
+      <ul>
+        <li>Lançamentos ilimitados</li>
+        <li>Metas e depósitos ilimitados</li>
+        <li>Pagamentos e histórico de dívidas</li>
+        <li>Relatórios financeiros completos</li>
+        <li>Orçamentos e alertas inteligentes</li>
+      </ul>
+
+      <p><strong>7 dias de teste grátis para novos usuários.</strong></p>
+      <p className="small">Assinaturas e pagamentos estarão disponíveis em breve.</p>
+    </>
+  )}
+</section>
+
 <nav className="desktopNav" aria-label="Navegação para computador">
   <div className="desktopBrand">
     PLANEJAR<span>+</span>
