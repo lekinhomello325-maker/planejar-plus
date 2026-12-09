@@ -241,9 +241,13 @@ else setDebtPayments((e.data||[]) as DebtPayment[]);
       });
 
     if (error) {
-      setMsg("Erro ao salvar: " + error.message);
-      return;
-    }
+  if (error.message.includes("Limite de 20 lançamentos")) {
+    setMsg("Você atingiu o limite de 20 lançamentos do plano Gratuito. Conheça o Premium para continuar!");
+  } else {
+    setMsg("Erro ao salvar: " + error.message);
+  }
+  return;
+}
 
     setDesc("");
     setAmount("");
