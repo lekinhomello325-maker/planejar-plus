@@ -162,6 +162,17 @@ if(
 
 async function load(){
   if(!supabase)return;
+  const { data: subscriptionData, error: subscriptionError } = await supabase
+  .from("subscriptions")
+  .select("plan,status,trial_ends_at")
+  .maybeSingle();
+
+if (subscriptionError) {
+  setSubscription(null);
+  setMsg("Não foi possível verificar sua assinatura.");
+} else {
+  setSubscription(subscriptionData as Subscription | null);
+}
 
   const [a,b,c,d,e]=await Promise.all([
     supabase.from("transactions").select("id,description,type,amount,category,transaction_date").order("transaction_date",{ascending:false}),
