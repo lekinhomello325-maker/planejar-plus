@@ -2070,6 +2070,9 @@ const upcomingDebts = debts.filter(debt => {
   <a href="#metas">
     <span>◎</span> Metas
   </a>
+  <a href="#premium">
+  <span>✦</span> Seja Premium
+</a>
 
   <div className="navFooter">
     <div>💚 Seu dinheiro, com direção.</div>
@@ -2105,9 +2108,6 @@ const upcomingDebts = debts.filter(debt => {
   <a href="#premium">
   <span>✦</span>
   <small>Premium</small>
-</a>
-  <a href="#premium">
-  <span>✦</span> Seja Premium
 </a>
 </nav>
 
