@@ -1036,7 +1036,7 @@ const upcomingDebts = debts.filter(debt => {
       <strong className="negative">{brl(reportExpenses)}</strong>
     </article>
   
-    </section>}
+    </section>
 
   <div className="categoryReport">
     <h3>Saúde financeira</h3>
