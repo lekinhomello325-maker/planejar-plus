@@ -1154,8 +1154,7 @@ const upcomingDebts = debts.filter(debt => {
 </div>
 
 
-{isPremium && (
-<div className="categoryReport evolutionPanel">
+{isPremium && ( <div className="categoryReport evolutionPanel">
   <details className="evolutionDetails">
     <summary>
       <div>
@@ -1258,7 +1257,7 @@ const upcomingDebts = debts.filter(debt => {
     </div>
   </details>
 </div>
-)}
+ )}
 </section> 
   <section className="grid">
   <article className="panel">
