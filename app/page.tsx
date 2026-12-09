@@ -954,7 +954,15 @@ const upcomingDebts = debts.filter(debt => {
 </header>
  {msg&&<div className="notice">{msg}</div>}
  {!session?<section className="panel auth"><p className="eyebrow">SEU PLANEJAMENTO COMEÇA AQUI</p><h1>{mode==="login"?"Bem-vindo de volta":"Crie sua conta"}</h1><form className="stack" onSubmit={auth}><label>E-mail<input type="email" required value={email} onChange={e=>setEmail(e.target.value)} placeholder="voce@email.com"/></label><label>Senha<input type="password" minLength={8} required value={password} onChange={e=>setPassword(e.target.value)} placeholder="Mínimo de 8 caracteres"/></label><button className="primary" disabled={busy}>{busy?"Aguarde...":mode==="login"?"Entrar":"Criar conta"}</button></form><button className="textButton" onClick={()=>setMode(mode==="login"?"signup":"login")}>{mode==="login"?"Ainda não tem conta? Cadastre-se":"Já tem conta? Entrar"}</button><p className="small">Pode ser necessário confirmar seu e-mail antes do primeiro acesso.</p></section>:<>
- <section className="welcome" id="inicio"><p className="eyebrow">VISÃO GERAL</p><h1>Seu dinheiro, com direção.</h1><p>Organize. Planeje. Conquiste.</p></section>
+ <section className="welcome" id="inicio">
+  <p className="eyebrow">VISÃO GERAL</p>
+  <h1>Seu dinheiro, com direção.</h1>
+  <p>Organize. Planeje. Conquiste.</p>
+  <small className="planLabel">
+    Plano atual: <strong>{planName}</strong>
+    {isPremium && subscription?.status === "trial" ? " • Teste grátis" : ""}
+  </small>
+</section>
    <section className="stats">
   <article className="stat balanceCard">
     <span>Saldo disponível</span>
