@@ -31,6 +31,16 @@ export default function Home(){
  const [session,setSession]=useState<Session|null>(null),[email,setEmail]=useState(""),[password,setPassword]=useState(""),[mode,setMode]=useState<"login"|"signup">("login"),[msg,setMsg]=useState(""),[busy,setBusy]=useState(false);
   const [showNotifications,setShowNotifications]=useState(false);
   const [subscription, setSubscription] = useState<Subscription | null>(null);
+  const isPremium =
+  subscription?.plan === "premium" &&
+  (
+    subscription.status === "active" ||
+    (
+      subscription.status === "trial" &&
+      !!subscription.trial_ends_at &&
+      new Date(subscription.trial_ends_at).getTime() > Date.now()
+    )
+  );
   // PERFIL DO USUÁRIO
 const [showProfile,setShowProfile]=useState(false);
 const [profileName,setProfileName]=useState("");
