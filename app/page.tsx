@@ -1020,7 +1020,7 @@ const upcomingDebts = debts.filter(debt => {
     />
   </label>
 
-    {isPremium && <section className="stats">
+    <section className="stats">
     <article className="stat">
       <span>Saldo do mês</span>
       <strong>{brl(reportBalance)}</strong>
@@ -1037,13 +1037,6 @@ const upcomingDebts = debts.filter(debt => {
     </article>
   
     </section>}
-
-  {!isPremium && (
-    <p className="small">
-      O plano Gratuito inclui o resumo financeiro. 
-      Assine o Premium para acessar relatórios completos.
-    </p>
-  )}
 
   <div className="categoryReport">
     <h3>Saúde financeira</h3>
@@ -1161,6 +1154,7 @@ const upcomingDebts = debts.filter(debt => {
 </div>
 
 
+{isPremium && (
 <div className="categoryReport evolutionPanel">
   <details className="evolutionDetails">
     <summary>
@@ -1264,7 +1258,7 @@ const upcomingDebts = debts.filter(debt => {
     </div>
   </details>
 </div>
-
+)}
 </section> 
   <section className="grid">
   <article className="panel">
