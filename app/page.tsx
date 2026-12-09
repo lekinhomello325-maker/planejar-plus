@@ -2102,6 +2102,13 @@ const upcomingDebts = debts.filter(debt => {
     <span>◎</span>
     <small>Metas</small>
   </a>
+  <a href="#premium">
+  <span>✦</span>
+  <small>Premium</small>
+</a>
+  <a href="#premium">
+  <span>✦</span> Seja Premium
+</a>
 </nav>
 
  </>}<footer>PLANEJAR+ · Organize. Planeje. Conquiste.</footer></main>
