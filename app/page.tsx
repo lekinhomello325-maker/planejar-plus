@@ -41,6 +41,7 @@ export default function Home(){
       new Date(subscription.trial_ends_at).getTime() > Date.now()
     )
   );
+  const planName = isPremium ? "Premium" : "Gratuito";
   // PERFIL DO USUÁRIO
 const [showProfile,setShowProfile]=useState(false);
 const [profileName,setProfileName]=useState("");
