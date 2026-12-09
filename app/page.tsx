@@ -1038,6 +1038,7 @@ const upcomingDebts = debts.filter(debt => {
   
     </section>
 
+  {isPremium && (
   <div className="categoryReport">
     <h3>Saúde financeira</h3>
 
@@ -1082,6 +1083,7 @@ const upcomingDebts = debts.filter(debt => {
       </p>
     )}
   </div>
+   )}
 
   <div className="categoryReport">
     <h3>🔔 Alertas de orçamento</h3>
