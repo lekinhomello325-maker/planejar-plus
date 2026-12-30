@@ -1141,7 +1141,10 @@ const upcomingDebts = debts.filter(debt => {
     </div>
   )}
 </div>
-    <div className="categoryReport">
+    
+{isPremium && (
+  <div className="categoryReport">
+
   <h3>Despesas por categoria</h3>
 
   {reportCategoryTotals.length===0 ? (
@@ -1172,7 +1175,7 @@ const upcomingDebts = debts.filter(debt => {
     </div>
    )}
 </div>
-
+)}
 
 {isPremium && ( <div className="categoryReport evolutionPanel">
   <details className="evolutionDetails">
