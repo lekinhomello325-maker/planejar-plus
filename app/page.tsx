@@ -1104,9 +1104,10 @@ const upcomingDebts = debts.filter(debt => {
    )}
 
   <div className="categoryReport">
+    {isPremium && (
+  <>
     <h3>🔔 Alertas de orçamento</h3>
-
-
+    
   {budgetAlerts.length === 0 ? (
     <p className="muted">
       Todos os orçamentos estão sob controle!
@@ -1139,7 +1140,9 @@ const upcomingDebts = debts.filter(debt => {
         </div>
       ))}
     </div>
-  )}
+    )}
+  </>
+)}
 </div>
     
 {isPremium && (
