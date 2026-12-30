@@ -1828,7 +1828,7 @@ const upcomingDebts = debts.filter(debt => {
     Excluir dívida
   </button>
 </div>
-                            {openDebtHistory === d.id && (
+                      {isPremium && openDebtHistory === d.id && (
                 <div className="categoryReport">
                   <h3>Histórico de pagamentos</h3>
 
