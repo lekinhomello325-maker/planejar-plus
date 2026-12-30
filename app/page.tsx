@@ -426,8 +426,7 @@ async function removeGoal(id: string) {
     creditor:debtCreditor.trim(),
     description:debtDescription.trim()||null,
     total_amount:Number(debtTotal),
-    paid_amount:Number(debtPaid),
-    due_date:debtDueDate||null,
+due_date:debtDueDate||null,
     installments:Math.max(1,Number(debtInstallments)||1)
   });
 
