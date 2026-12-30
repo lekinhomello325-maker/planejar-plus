@@ -1778,28 +1778,37 @@ const upcomingDebts = debts.filter(debt => {
                 Parcelas: {d.installments}
               </p>
 
-              <button
-                type="button"
-                className="secondary"
-                onClick={() =>
-                  setOpenDebtHistory(
-                    openDebtHistory === d.id ? null : d.id
-                  )
-                }
-              >
-                {openDebtHistory === d.id
-                  ? "Fechar histórico"
-                  : "Ver histórico"}
-              </button>
+{isPremium ? (
+  <>
+    <button
+      type="button"
+      className="secondary"
+      onClick={() =>
+        setOpenDebtHistory(
+          openDebtHistory === d.id ? null : d.id
+        )
+      }
+    >
+      {openDebtHistory === d.id
+        ? "Fechar histórico"
+        : "Ver histórico"}
+    </button>
 
-              <button
-                type="button"
-                className="secondary"
-                disabled={busy || remaining <= 0}
-                onClick={() => registerDebtPayment(d)}
-              >
-                Registrar pagamento
-              </button>
+    <button
+      type="button"
+      className="secondary"
+      disabled={busy || remaining <= 0}
+      onClick={() => registerDebtPayment(d)}
+    >
+      Registrar pagamento
+    </button>
+  </>
+) : (
+  <p className="muted">
+    Pagamentos e histórico de dívidas disponíveis no Premium.
+  </p>
+)}
+
               <div className="two">
   <button
     type="button"
